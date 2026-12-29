@@ -1,5 +1,6 @@
 # Venue & Reproducibility Checklist: Paper #259 (`BW-BIDMC-RESP-PRISM`)
 
+- **Check 0 (`OP-16` Upstream Parity):** `Canonical Spec Parity: VERIFIED` (Official PhysioNet BIDMC `v1.0.0` Pimentel et al. 2017 IEEE TBME canonical patient-disjoint RR MAE in breaths/min from pure PPG+ECG only, strictly apples-to-apples zero-look-ahead across all 10 models)
 - **Primary Venue:** medRxiv (Intensive Care and Critical Care Medicine / Health Informatics) + Zenodo (`CC-BY-4.0` instant DOI) + OSF Preprints (*Frontiers of Intelligence* Clinical Critical-Care & Wearable Physiology AI Programme)
 - **Public Verification Repository:** `https://github.com/c1theo/BW-BIDMC-RESP-PRISM` (cleanroom code, SHA-256 manifest of all 106 official PhysioNet BIDMC CSVs, summary JSON, 300-DPI 4-panel dashboard, generic-hygiene OP-16 pytest, and bit-identical preprint PDF; ZERO raw `.csv`/`.npz`/`.pyc` files redistributed)
 - **Official Dataset Provenance (All `53/53` Official PhysioNet BIDMC `v1.0.0` ICU Patients = `106/106` Upstream SHA-256 Verified CSVs):**

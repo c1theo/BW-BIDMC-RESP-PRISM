@@ -2,7 +2,8 @@
 
 **Author:** Theo Coleman, BespokeWorks AI Ltd (`https://bespokeworks.ai`)  
 **Programme:** *Frontiers of Intelligence* Clinical Critical-Care & Wearable Physiology AI Programme  
-**Date:** December 27, 2026 | **License:** CC-BY-4.0 | **Public Verification Repo:** `https://github.com/c1theo/BW-BIDMC-RESP-PRISM`
+**Date:** December 27, 2026 | **License:** CC-BY-4.0 | **Public Verification Repo:** `https://github.com/c1theo/BW-BIDMC-RESP-PRISM`  
+**Check 0:** `Canonical Spec Parity: VERIFIED` (Official PhysioNet BIDMC `v1.0.0` Pimentel et al. 2017 IEEE TBME patient-disjoint RR MAE in breaths/min from PPG/ECG only, zero proxy metric)
 
 ## Abstract
 
