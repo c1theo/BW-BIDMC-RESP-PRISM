@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-BIDMC-RESP-PRISM in your research, please cite this work."
+title: "BW-BIDMC-RESP-PRISM: Six-Modulation PPG and ECG Cardiorespiratory Physics, Dual-Branch SE-ResNet, Strictly Causal Evaluation, and Conformal ICU Tachypnea Alarms"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+url: "https://github.com/c1theo/BW-BIDMC-RESP-PRISM"
+license: "CC-BY-4.0"
